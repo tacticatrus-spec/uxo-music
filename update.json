@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.14.0",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.0.zip",
-  "sha256": "894c0f4eb14416ebfd62ff57327ed22e1e1e37d62eca463c8cf17d1044582105",
-  "notes": "Каталог 117 артистов с поиском и страницами в Telegram. Редактор списка до 500 артистов и кнопка вставки. Ссылки площадок из BandLink и кнопки YouTube из источника. Сохранение ваших настроек."
+  "version": "0.14.1",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.1.zip",
+  "sha256": "119d416dad8d71b6fa074b29b7d85cde414d131145827080627d90669cbd0efe",
+  "notes": "Подписка на конкретного артиста прямо из нового поста: переход к подтверждению без поиска. Сохранены кнопки прослушивания и существующие подписки."
 }
