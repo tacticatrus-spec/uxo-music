@@ -1,0 +1,7 @@
+{
+  "product": "uxo-music-local",
+  "version": "0.13.1",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.13.1.zip",
+  "sha256": "0a0c6d45ceb7d3954f2d6c75b01d3c6b760c41d6e33b3d30dad4565e206dbf90",
+  "notes": "Исправлено выделение имени артиста для хэштегов и подписок; убраны лишние пробелы в кавычках. Подключён опубликованный источник обновлений."
+}
