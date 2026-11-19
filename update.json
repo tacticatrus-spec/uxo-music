@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.13.1",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.13.1.zip",
-  "sha256": "0a0c6d45ceb7d3954f2d6c75b01d3c6b760c41d6e33b3d30dad4565e206dbf90",
-  "notes": "Исправлено выделение имени артиста для хэштегов и подписок; убраны лишние пробелы в кавычках. Подключён опубликованный источник обновлений."
+  "version": "0.14.0",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.0.zip",
+  "sha256": "894c0f4eb14416ebfd62ff57327ed22e1e1e37d62eca463c8cf17d1044582105",
+  "notes": "Каталог 117 артистов с поиском и страницами в Telegram. Редактор списка до 500 артистов и кнопка вставки. Ссылки площадок из BandLink и кнопки YouTube из источника. Сохранение ваших настроек."
 }
