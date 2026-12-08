@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.7",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.7.zip",
-  "sha256": "fc1b804f9106d49e454c5c6996ef8840a5518e73f0f9305324b2507bf83d537a",
-  "notes": "Поиск окна прикрепления музыки теперь привязан к фактическому data-testid поля VK, без зависимости от точного заголовка. Исправление проверено на HTML-примере; полное прикрепление ещё требует проверки. Канал VK без изменений."
+  "version": "0.15.8",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.8.zip",
+  "sha256": "450583a7973d13cc14ed863f1d785464e629eb0efee31dfd25867d3e31f643ff",
+  "notes": "По полному HTML VK: окно музыки определяется через role=dialog и audio_picker_header; поле type=search ищется внутри этого окна без обязательного data-testid. Полное прикрепление ещё не подтверждено. Канал VK без изменений."
 }
