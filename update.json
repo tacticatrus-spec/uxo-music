@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.14.2",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.2.zip",
-  "sha256": "1067cd664472348ca296614df2434c0b0bf427a11f8c47a9904022e554efcaef",
-  "notes": "VK: исправлен поиск кнопки создания записи с вложенными подписями и aria-label; устранён ложный конфликт вложенных элементов. Требуется тест с фото на вашем компьютере."
+  "version": "0.14.3",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.3.zip",
+  "sha256": "a02d65f08a7765c35e1e3da201cb584c8e6fa3a44d0e956f6da207778644710e",
+  "notes": "VK: поиск Создать ограничен настоящими кнопками, ссылками и пунктами меню. Контейнеры с той же подписью больше не вызывают ложную неоднозначность."
 }
