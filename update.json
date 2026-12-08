@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.14.4",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.14.4.zip",
-  "sha256": "da6f95cecb9b264d9df0a50812fc0fb872b3fc5a948248af7e139b322d68e777",
-  "notes": "VK: поддержка редактора Создать → Пост → Далее → Опубликовать, полей textarea и вложенных подписей меню. Проверка вставленного текста перед отправкой. Автоматическая отправка требует успешного теста с фото."
+  "version": "0.15.0",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.0.zip",
+  "sha256": "a4d130bddba37caaf0e56c02c1ca0a3353775b0b30d86d597bdfe0321930194e",
+  "notes": "Добавлены отдельный тест и выключенное по умолчанию дублирование в канал VK мессенджера; экспериментальный тест прикрепления точного трека из каталога VK к посту на стене. Требуется проверка на вашем компьютере."
 }
