@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.6",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.6.zip",
-  "sha256": "c9b75665ebf44340a5d52eae123ee9981f35c2c26be96366bad9ca9d6a6e5c47",
-  "notes": "Исправлен поиск кнопки Музыка с вложенным неразрывным пробелом на основе присланной разметки VK. Полный сценарий прикрепления требует проверки в Chrome. Канал VK без изменений."
+  "version": "0.15.7",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.7.zip",
+  "sha256": "fc1b804f9106d49e454c5c6996ef8840a5518e73f0f9305324b2507bf83d537a",
+  "notes": "Поиск окна прикрепления музыки теперь привязан к фактическому data-testid поля VK, без зависимости от точного заголовка. Исправление проверено на HTML-примере; полное прикрепление ещё требует проверки. Канал VK без изменений."
 }
