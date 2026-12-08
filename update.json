@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.8",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.8.zip",
-  "sha256": "450583a7973d13cc14ed863f1d785464e629eb0efee31dfd25867d3e31f643ff",
-  "notes": "По полному HTML VK: окно музыки определяется через role=dialog и audio_picker_header; поле type=search ищется внутри этого окна без обязательного data-testid. Полное прикрепление ещё не подтверждено. Канал VK без изменений."
+  "version": "0.15.9",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.9.zip",
+  "sha256": "de85fb24f86fe2fa55f3b765b71fdd97b1d1a3c9b30e0f5248b99024ac3c4793",
+  "notes": "Канал VK: фото выбирается через меню вложений + → Фото, даже если на странице уже есть общее поле файлов. Улучшена причина ошибки в диагностике. Проверено кодом, публикация в канале ещё не подтверждена."
 }
