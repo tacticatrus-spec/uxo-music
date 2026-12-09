@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.10",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.10.zip",
-  "sha256": "a86e72def4077df4c72bf1a427f164374fe43b41c79742eb7df6d4c4fcd8457d",
-  "notes": "Канал VK: файл передаётся в поле, которое Chrome указал при открытии окна выбора фото. Проверка на живом канале ещё не выполнена."
+  "version": "0.15.11",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.11.zip",
+  "sha256": "b90362c3082e8be8a84119b4ec9f20b34bedac13e1f32c20754feaa1802749c4",
+  "notes": "Стена VK: ищем сначала по исполнителю, при необходимости дописываем название без последней буквы, затем проверяем полный запрос и название отдельно. Выбираем только точное совпадение названия и исполнителя."
 }
