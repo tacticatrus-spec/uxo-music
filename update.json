@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.15",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.15.zip",
-  "sha256": "305771c276795a13590acb5a184455ba74cba9139d358853b19d4871210313a5",
-  "notes": "Стена VK: сопоставление текста учитывает эмодзи, которые VK показывает картинками. Уже опубликованный тест можно подтвердить вручную после проверки той же записи в Chrome."
+  "version": "0.15.16",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.16.zip",
+  "sha256": "c2fe623e6e8aa119773b7456036658f7a6c3354efab70cad7db438981f6c3de3",
+  "notes": "Стена ВК: если кнопка публикации уже нажата и открыта нужная стена, истечение времени проверки этой записи больше не блокирует следующие слоты. Пост с неизвестным результатом не повторяется."
 }
