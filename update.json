@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.13",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.13.zip",
-  "sha256": "0e86bfde02241505ebee54f5dcb0df57d2f16294f7b4cb167c60b803c1a533ef",
-  "notes": "Канал VK: фото прикрепляется до ввода текста и ссылки. Перед отправкой программа проверяет, что исходное фото осталось в редакторе."
+  "version": "0.15.14",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.14.zip",
+  "sha256": "677d26baf5830584e188ee13c16e4545b6f940ed5548696a2595ec7ca1d6e907",
+  "notes": "Стена VK: можно подтвердить по ссылке уже опубликованный тест с фото. Уточнена автоматическая проверка новых записей и ссылок в них."
 }
