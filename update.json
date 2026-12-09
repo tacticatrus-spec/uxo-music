@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.14",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.14.zip",
-  "sha256": "677d26baf5830584e188ee13c16e4545b6f940ed5548696a2595ec7ca1d6e907",
-  "notes": "Стена VK: можно подтвердить по ссылке уже опубликованный тест с фото. Уточнена автоматическая проверка новых записей и ссылок в них."
+  "version": "0.15.15",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.15.zip",
+  "sha256": "305771c276795a13590acb5a184455ba74cba9139d358853b19d4871210313a5",
+  "notes": "Стена VK: сопоставление текста учитывает эмодзи, которые VK показывает картинками. Уже опубликованный тест можно подтвердить вручную после проверки той же записи в Chrome."
 }
