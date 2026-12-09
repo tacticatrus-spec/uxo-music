@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.12",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.12.zip",
-  "sha256": "fbf85e1e7e7b2e43d6ee9797e7985796d1faf2ad1247957506fe0874269713c2",
-  "notes": "Стена VK: каждый новый запрос полностью заменяет предыдущий. Если поле поиска не приняло текст, выбор трека останавливается."
+  "version": "0.15.13",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.13.zip",
+  "sha256": "0e86bfde02241505ebee54f5dcb0df57d2f16294f7b4cb167c60b803c1a533ef",
+  "notes": "Канал VK: фото прикрепляется до ввода текста и ссылки. Перед отправкой программа проверяет, что исходное фото осталось в редакторе."
 }
