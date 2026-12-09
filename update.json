@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.11",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.11.zip",
-  "sha256": "b90362c3082e8be8a84119b4ec9f20b34bedac13e1f32c20754feaa1802749c4",
-  "notes": "Стена VK: ищем сначала по исполнителю, при необходимости дописываем название без последней буквы, затем проверяем полный запрос и название отдельно. Выбираем только точное совпадение названия и исполнителя."
+  "version": "0.15.12",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.12.zip",
+  "sha256": "fbf85e1e7e7b2e43d6ee9797e7985796d1faf2ad1247957506fe0874269713c2",
+  "notes": "Стена VK: каждый новый запрос полностью заменяет предыдущий. Если поле поиска не приняло текст, выбор трека останавливается."
 }
