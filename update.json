@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.9",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.9.zip",
-  "sha256": "de85fb24f86fe2fa55f3b765b71fdd97b1d1a3c9b30e0f5248b99024ac3c4793",
-  "notes": "Канал VK: фото выбирается через меню вложений + → Фото, даже если на странице уже есть общее поле файлов. Улучшена причина ошибки в диагностике. Проверено кодом, публикация в канале ещё не подтверждена."
+  "version": "0.15.10",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.10.zip",
+  "sha256": "a86e72def4077df4c72bf1a427f164374fe43b41c79742eb7df6d4c4fcd8457d",
+  "notes": "Канал VK: файл передаётся в поле, которое Chrome указал при открытии окна выбора фото. Проверка на живом канале ещё не выполнена."
 }
