@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.16",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.16.zip",
-  "sha256": "c2fe623e6e8aa119773b7456036658f7a6c3354efab70cad7db438981f6c3de3",
-  "notes": "Стена ВК: если кнопка публикации уже нажата и открыта нужная стена, истечение времени проверки этой записи больше не блокирует следующие слоты. Пост с неизвестным результатом не повторяется."
+  "version": "0.15.17",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.17.zip",
+  "sha256": "b034a1f5ecf6b97024ea29f05621c2b24a6c3b973edabf8b8f3ecabd09e3b4bf",
+  "notes": "Стена VK: ждём готовности пунктов меню. Если редактор не открылся и Chrome остался на нужной стене, следующие публикации по расписанию продолжаются."
 }
