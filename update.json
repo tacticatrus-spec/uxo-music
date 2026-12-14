@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.18",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.18.zip",
-  "sha256": "1543318a09be26f36f25dae3a05334c405fa39df3a13ca1d9983051ac2ffb0e4",
-  "notes": "VK: поиск пункта «Пост» по видимой подписи, без прокрутки открытого меню. Диагностика различает поиск пункта, нажатие и ожидание редактора."
+  "version": "0.15.19",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.19.zip",
+  "sha256": "467742ec269683c41ddffe20ec549a49ccea8458d69227d9418d1fbad57504a7",
+  "notes": "Стена VK: подпись вставляется после загрузки фото и проверяется перед публикацией. Если текст не подтверждён, запись с одним фото не отправляется."
 }
