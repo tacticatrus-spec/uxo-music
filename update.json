@@ -1,7 +1,7 @@
 {
   "product": "uxo-music-local",
-  "version": "0.15.19",
-  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.19.zip",
-  "sha256": "467742ec269683c41ddffe20ec549a49ccea8458d69227d9418d1fbad57504a7",
-  "notes": "Стена VK: подпись вставляется после загрузки фото и проверяется перед публикацией. Если текст не подтверждён, запись с одним фото не отправляется."
+  "version": "0.15.20",
+  "url": "https://raw.githubusercontent.com/tacticatrus-spec/uxo-music/main/UXO_Music_Local_v0.15.20.zip",
+  "sha256": "329dde4d5af0c24d796b9612363aef09d2545133b9d2d2db5234a9a572cd20e4",
+  "notes": "В 08:00 выходит обычный гороскоп для 12 знаков: повседневные дела, общение, работа и отдых. Музыкальные опросы и расписание сохранены."
 }
